@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Achievements</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<a href="index.html" class="back-btn">← Back</a>
+
+<h1>Things I'm Proud Of</h1>
+
+<h2>Education</h2>
+<p>The fact that i went this far despite everything<br>
+i failed, tried again, then failed but used that failure in my favor(Bac) <br>
+in uni i keep going higher through the years<br>
+actually Locked in<br>
+perfect reputation w teachers for personal network<br>
+and different educations through my hobbies which i'm so proud of.<br>
+ended up in places i never thought i'd enter...</p>
+<br>
+<h2>Personal Growth</h2>
+<p>oh this one is too deep...<br><br>
+i went through hell actually, i ecperienced all typa monsters in human forms<br>
+but thank god... i learned from every Fucked up experience i went through and i am so proud of myself.<br><br>
+i lost people i never thought i'd loose, and that was god's protection so now i don't consider it as a loss.<br>
+i was critisized endless of times but that changed me to the point where people wish to be me instead, and i'm not even exaggerating,<br>
+i used all my past experiences to build the carachter my kid version would feel safe with... the typa carachter i always wished to be now is me.<br>
+i even developped my relationship with god which healed a big part of me.<br>
+and the results of all that led to meet the best person Alive hihihi❤
+<br>
+<br>
+<br>
+Forever grateful❤الحمد لله</p>
+
+
+<script>
+for (let i = 0; i < 20; i++) {
+    let heart = document.createElement("div");
+
+    heart.innerHTML = "❤";
+    heart.style.position = "fixed";
+    heart.style.color = "#8b0714";
+    heart.style.fontSize = (10 + Math.random() * 15) + "px";
+    heart.style.left = Math.random() * window.innerWidth + "px";
+    heart.style.top = Math.random() * window.innerHeight + "px";
+    heart.style.opacity = 0.6;
+    heart.style.zIndex = "0";
+    heart.style.pointerEvents = "none";
+
+    heart.animate([
+        { transform: "translateY(0px)", opacity: 0.6 },
+        { transform: "translateY(-100vh)", opacity: 0 }
+    ], {
+        duration: 8000 + Math.random() * 5000,
+        iterations: Infinity
+    });
+
+    document.body.appendChild(heart);
+}
+</script>
+</body>
+</html>

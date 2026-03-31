@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Things I Wanna Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<a href="index.html" class="back-btn">← Back</a>
+
+<h1>Things I Wanna Experience</h1>
+
+<h2>Traveling</h2>
+<p>Man... you have no idea how bad i wanna experience a different weather, language, people, cultures...<br><br>
+Korea: i wanna experience walking in seoul at night<br>
+Eating teokbokki while standing out there<br>
+Eating ramyeon in their supermarkets<br>
+Kareoke<br>
+Buying their cute kpop stuff & their cute clothes<br>
+BBQ<br>
+Ordering in my cute A2 Korean<br>
+riding a bicycle at han river...<br><br>
+Switzerland: OMG THEIR NATURE IS MY DREAM !!!<br>
+i wanna experience running in the large green spacess care-free<br>
+sit in calm in their clean rivers<br>
+have cute picnics in their clean grass<br>
+riding a bicycle in the middle of nature, green grass, flowers, rivers, trees, cute houses and calmness with no one around like you're alone in the world...<br><br>
+Scotland: ohhh the victorian phase vibesss<br>
+the castles, the books, and that aestetic like you're living in the 1800s<br><br>
+
+And sooo many other countries nshallah one day i will be able to experience❤
+<br><br>
+<br>
+<h2>endless Skills</h2>
+<p>i wanna experience the surprise in people's faces everytime they realiwe that i'm able to do something that requires a lot of studies.<br>
+and i wanna see the proud look in the faces of the people who Love me.<br>
+i wanna learn a lot so i open multiple opportunities for my self and be in places i deserve.<br><br>
+
+❤ربي زدني علما</p>
+<br>
+<h2>Peace of mind</h2>
+<p>Not having to worry about anything.<br>
+Simply just living life at its fullest...<br>
+Being able to help ppl who deserve it as much as i can and be there for the person i Love.<br><br>
+
+aya nchalah rbi yrz9na hihihi❤ </p>
+<script>
+for (let i = 0; i < 20; i++) {
+    let heart = document.createElement("div");
+
+    heart.innerHTML = "❤";
+    heart.style.position = "fixed";
+    heart.style.color = "#8b0714";
+    heart.style.fontSize = (10 + Math.random() * 15) + "px";
+    heart.style.left = Math.random() * window.innerWidth + "px";
+    heart.style.top = Math.random() * window.innerHeight + "px";
+    heart.style.opacity = 0.6;
+    heart.style.zIndex = "0";
+    heart.style.pointerEvents = "none";
+
+    heart.animate([
+        { transform: "translateY(0px)", opacity: 0.6 },
+        { transform: "translateY(-100vh)", opacity: 0 }
+    ], {
+        duration: 8000 + Math.random() * 5000,
+        iterations: Infinity
+    });
+
+    document.body.appendChild(heart);
+}
+</script>
+</body>
+</html>

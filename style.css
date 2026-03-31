@@ -1,0 +1,107 @@
+/* Import cute font */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+body {
+    background-color: #fae1dd; /* light army green */
+    color: #8b0714; /* cherry red */
+    font-family: "Great vibes", cursive;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    animation: fadeIn 1.5s ease-in;
+}
+
+/* Smooth page fade */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Main title */
+h1 {
+    font-family: "Great vibes", cursive;
+    font-size: 40px;
+    margin-top: 30px;
+}
+/* Subtitles */
+h2 {
+    font-family: "Great vibes", cursive;
+    font-weight: 500;
+    font-size: 32px;
+}
+p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    font-weight: 300;
+}
+/* Container */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+}
+
+/* Cards */
+.card {
+    text-decoration: none;
+    color: #8b0714;
+    transition: transform 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* Images */
+.card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 3px solid #8b0714;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transition: all 0.4s ease;
+}
+
+
+/* Cute back button */
+.back-btn {
+    display: inline-block;
+    margin: 25px;
+    padding: 10px 22px;
+    border: 2px solid #8b0714;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #8b0714;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+    background-color: #8b0714;
+    color: #fae1dd;
+    transform: scale(1.05);
+}
+
+/* Paragraph style */
+p {
+    width: 60%;
+    margin: 10px auto 25px auto;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* Mobile friendly 📱 */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    p {
+        width: 85%;
+    }
+}

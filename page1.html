@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Hobbies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<a href="index.html" class="back-btn">← Back</a>
+
+<h1>My Hobbies</h1>
+
+<h2>Kpop & Kdramas</h2>
+<p>i'm mentioning this first cuz it's really my fav thing to do. <br><br>
+ Starting from Kdramas since i got into that world first: <br>
+i've discovered kdramas first in 2020, so it has been 6 years now.<br>
+it's a whole world, like the vibe and the feeling it gives is just a whole other level <br>
+Happiness u coudln't find in the real world (Business proposal) <br>
+The intense scenes that make your hearts beats like you are with them (Mouse) <br>
+Romance that you actually never considered (Lovely Runner) <br>
+but not just that, it's their cute behavior, their respectful scenes, and the way they make you feel every feeling with them<br>
+till the point that you feel like you aactually experiened that scene yourself like a whole adventure ! <br><br>
+Now kpop because Kdramas led me to it: <br>
+and OMG i can't even describe it with words! <br>
+ it's true that my fav are BTS but it's not just that <br>
+starting from the different vibe of each groupe, the songs, the edits, the memes, the Lives... <br>
+it makes you escape from reality when u want to. <br>
+i thought it's just a phase but... why would i leave something that makes me happy? hihihi.</p>
+<br>
+<h2>Dancing</h2>
+<p>Well simply... i am a girl with too much energy and i didn't know where to spend them<br>
+so i discovered dancing, and yes it's also another world when you blast the music and just vibe without thinking of anything else!<br>
+you just move your body with an empty brain that's just care-free at that moment.<br>
+it's something i'm good at, and i will never hate.</p>
+<br>
+<h2>Learning Languages</h2>
+<p>i don't take it seriously but i still consider it as a hobby since i enjoy doing it.<br>
+beside... i can speak in any accent it's just the vocabulary tha's a bit weak. but that doesn't make my accent any less of a skii which make me really enjoy learning new words especially in Korean!<br>
+it makes me feel so multilangual and skilled, it's such a unique feeling really.</p>
+<br>
+<h2>crocheting & creating websites</h2>
+<p> And these are my new hobbies that i developped this year!!!<br>
+i'm so happy about them cuz it makes me feel like i'm always developping myself.<br><br>
+ Crocheting just turns my brain off, and its result is so heart-warming especially when it's a gift, as a gift-giver person.<br>
+and Creating Webs makes me feel like a nerdy lost in codes hihihi.<br><br><br>
+<br>
+inshallah i develop more skills in the coming years❤. </p>
+
+<script>
+for (let i = 0; i < 20; i++) {
+    let heart = document.createElement("div");
+
+    heart.innerHTML = "❤";
+    heart.style.position = "fixed";
+    heart.style.color = "#8b0714";
+    heart.style.fontSize = (10 + Math.random() * 15) + "px";
+    heart.style.left = Math.random() * window.innerWidth + "px";
+    heart.style.top = Math.random() * window.innerHeight + "px";
+    heart.style.opacity = 0.6;
+    heart.style.zIndex = "0";
+    heart.style.pointerEvents = "none";
+
+    heart.animate([
+        { transform: "translateY(0px)", opacity: 0.6 },
+        { transform: "translateY(-100vh)", opacity: 0 }
+    ], {
+        duration: 8000 + Math.random() * 5000,
+        iterations: Infinity
+    });
+
+    document.body.appendChild(heart);
+}
+</script>
+</body>
+</html>
